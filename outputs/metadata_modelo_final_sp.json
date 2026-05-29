@@ -1,0 +1,57 @@
+{
+    "modelo": "XGBoost_Final_Sin_Flags",
+    "target": "SP_FIN",
+    "fecha_col": "FecCierre",
+    "variables_numericas": [
+        "ratio_edad_plazo_cap",
+        "meses_remanentes_cap",
+        "edad_meses",
+        "log_dias_mora",
+        "ratio_sven_stot_cap",
+        "ratio_prox_pago_cap_stot",
+        "log_impproxpagocap",
+        "log_impprimdispos",
+        "ratio_saldo_importe_cap",
+        "flag_tiene_garantia_rep",
+        "ratio_garantia_rep_importe_cap",
+        "flag_revolvente"
+    ],
+    "variables_categoricas": [
+        "segmento_grp",
+        "subsegmento_grp",
+        "garant_rep_grp"
+    ],
+    "features_finales": [
+        "ratio_edad_plazo_cap",
+        "meses_remanentes_cap",
+        "edad_meses",
+        "log_dias_mora",
+        "ratio_sven_stot_cap",
+        "ratio_prox_pago_cap_stot",
+        "log_impproxpagocap",
+        "log_impprimdispos",
+        "ratio_saldo_importe_cap",
+        "flag_tiene_garantia_rep",
+        "ratio_garantia_rep_importe_cap",
+        "flag_revolvente",
+        "segmento_grp",
+        "subsegmento_grp",
+        "garant_rep_grp"
+    ],
+    "flags_excluidas": [
+        "flag_revolvente_missing",
+        "flag_plazo_orig_invalido"
+    ],
+    "hiperparametros": {
+        "colsample_bytree": 0.7667980138986576,
+        "gamma": 0.00041159915004217846,
+        "learning_rate": 0.030389098799105757,
+        "max_depth": 2,
+        "min_child_weight": 6,
+        "n_estimators": 643,
+        "reg_alpha": 0.8158738235092007,
+        "reg_lambda": 2.0589728197687913,
+        "subsample": 0.7136387385224853
+    },
+    "comentario": "Modelo final seleccionado sin flags de calidad por interpretabilidad y desempeño similar al modelo con flags."
+}
